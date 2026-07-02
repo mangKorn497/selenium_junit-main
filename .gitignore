@@ -1,0 +1,7 @@
+# Build output
+target/
+bin/
+
+# OS / editor
+.DS_Store
+*.log
